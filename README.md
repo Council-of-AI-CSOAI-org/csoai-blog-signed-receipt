@@ -39,13 +39,13 @@ That's the gap GSPC fills.
 
 ## About CSOAI
 
-CSOAI (Council of AI) is the UK's sovereign AI governance measurement body.
-Live board: https://councilof.ai/board — 22 axes measured, signed, verifiable.
+CSOAI (Council of AI, operated by CSOAI Ltd, UK company 16939677) is an independent AI-behaviour measurement and evidence organisation.
+Live board: https://councilof.ai/board/ (`GET https://councilof.ai/api/gspc` — 34 axes measured; verification is free at https://councilof.ai/gspc-verify/).
 
 ---
 
 ## See also
 
-- [awesome-csoai-repos](https://github.com/CSOAI-ORG/awesome-csoai-repos) — index of all 41+ CSOAI repos
+- [gspc-board](https://github.com/CSOAI-ORG/gspc-board) — dated GSPC board snapshots
 - [councilof-ai](https://github.com/CSOAI-ORG/councilof-ai) — main CSOAI repo
 - [councilof.ai](https://councilof.ai) — live measurement board
